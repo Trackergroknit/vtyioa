@@ -1,0 +1,47 @@
+# agenti
+
+> agenti is an MCP server and TypeScript SDK that give AI agents their own crypto wallet, so they can pay x402 APIs, check balances, receive USDC and trade on Solana. Works with Claude, Cursor, Windsurf and any MCP client, with LangChain, Vercel AI SDK and ElizaOS adapters. EVM and Solana. Not on npm yet: install from a clone (pnpm install && pnpm build).
+
+agenti is a public repository by nirholas, part of the three.ws ecosystem. The LICENSE file reserves all rights.
+
+## Docs
+
+- [README](https://github.com/nirholas/agenti/blob/HEAD/README.md): install, usage and reference
+- [Install](https://github.com/nirholas/agenti/blob/HEAD/README.md#install)
+- [FAQ](https://github.com/nirholas/agenti/blob/HEAD/README.md#faq)
+- [Vision](https://github.com/nirholas/agenti/blob/HEAD/README.md#vision)
+- [Packages](https://github.com/nirholas/agenti/blob/HEAD/README.md#packages)
+- [Quick Start](https://github.com/nirholas/agenti/blob/HEAD/README.md#quick-start)
+- [MCP Server: Plug Into Any LLM](https://github.com/nirholas/agenti/blob/HEAD/README.md#mcp-server-plug-into-any-llm)
+- [Framework Integrations](https://github.com/nirholas/agenti/blob/HEAD/README.md#framework-integrations)
+- [How Payments Work](https://github.com/nirholas/agenti/blob/HEAD/README.md#how-payments-work)
+- [Building a Paid API](https://github.com/nirholas/agenti/blob/HEAD/README.md#building-a-paid-api)
+- [Solana Trading Tutorials](https://github.com/nirholas/agenti/blob/HEAD/README.md#solana-trading-tutorials)
+- [AGENTS.md](https://github.com/nirholas/agenti/blob/HEAD/AGENTS.md): guidance for coding agents
+- [Full text for LLMs](https://github.com/nirholas/agenti/blob/HEAD/llms-full.txt): the README inlined
+
+## Packages and examples
+
+- [@agenti/mcp](https://github.com/nirholas/agenti/tree/HEAD/packages/mcp#readme): MCP server (stdio or HTTP), 124 tools for wallets, x402 payments, market data and Solana
+- [@agenti/sdk](https://github.com/nirholas/agenti/tree/HEAD/packages/sdk#readme): `agenti()` client with `pay`, `balance` and `receive`, plus LangChain, Vercel AI and ElizaOS adapters
+- [@agenti/cli](https://github.com/nirholas/agenti/tree/HEAD/packages/cli#readme): `agenti generate` turns a verified contract (via Sourcify) into an MCP server
+- [@agenti/gateway](https://github.com/nirholas/agenti/tree/HEAD/packages/gateway#readme): paywall an Express API or MCP server with x402
+- [@agenti/conformance](https://github.com/nirholas/agenti/tree/HEAD/packages/conformance#readme): 14 attacks on an x402 wallet's spending limits, with results for agenti and the official client
+- [x402/](https://github.com/nirholas/agenti/tree/HEAD/x402#readme): copies of 73 x402 projects (paid services, facilitators, clients, MCP servers), each standalone with its own license
+- [examples/](https://github.com/nirholas/agenti/tree/HEAD/examples): runnable scripts, for example `pnpm --filter @agenti/examples run 22` (MCP client calling a live market tool)
+- [@agenti/treasury](https://github.com/nirholas/agenti/tree/HEAD/packages/treasury#readme): budgets, human approvals, reports, webhooks, multisig, audit log
+- [@agenti/trust](https://github.com/nirholas/agenti/tree/HEAD/packages/trust#readme): ERC-8004 reputation, DIDs, payment credentials, agent registry, trust checks
+- [@agenti/commerce](https://github.com/nirholas/agenti/tree/HEAD/packages/commerce#readme): payment channels, streams, invoices, escrow, negotiation, pipelines, netting
+- [@agenti/server](https://github.com/nirholas/agenti/tree/HEAD/packages/server#readme): turn a function into a paid endpoint
+- [Plugins](https://agenti.cash/plugins/): Stripe, Bitrefill, Uniswap, LI.FI bridge, PayPal, Lightning
+- [@agenti/chain](https://github.com/nirholas/agenti/tree/HEAD/packages/chain#readme): launch kit and local devnet for Agenti Chain, which is not launched
+- [Roadmap sources](https://agenti.cash/roadmap-sources.md): what each feature is built on and how it was tested
+
+## Project
+
+- [Source](https://github.com/nirholas/agenti)
+- [Issues](https://github.com/nirholas/agenti/issues)
+- [Discussions](https://github.com/nirholas/agenti/discussions)
+- [Homepage](https://agenti.cash)
+- [three.ws](https://three.ws): the platform this is part of
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

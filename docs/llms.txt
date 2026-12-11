@@ -1,0 +1,34 @@
+# agenti
+
+> agenti is an MCP server and TypeScript SDK that give AI agents their own crypto wallet, so they can pay x402 APIs, check balances, receive USDC and trade on Solana. Works with Claude, Cursor, Windsurf and any MCP client, with LangChain, Vercel AI SDK and ElizaOS adapters. Not on npm yet: install from a clone.
+
+The repository is public by nirholas. Its LICENSE file reserves all rights.
+
+## Docs
+
+- [Home](https://agenti.cash/): what it does, install, MCP setup and FAQ
+- [Getting started](https://agenti.cash/getting-started.md): clone, build and verify
+- [Examples](https://agenti.cash/examples.md): the x402 payment flow, runnable scripts and architecture
+- [README](https://github.com/nirholas/agenti/blob/HEAD/README.md): the complete reference and FAQ
+- [Full text for LLMs](https://agenti.cash/llms-full.txt): the README inlined
+
+## Packages
+
+- [@agenti/mcp](https://github.com/nirholas/agenti/tree/HEAD/packages/mcp#readme): MCP server (stdio or HTTP), 124 tools for wallets, x402 payments, market data and Solana
+- [@agenti/sdk](https://github.com/nirholas/agenti/tree/HEAD/packages/sdk#readme): `agenti()` client with `pay`, `balance` and `receive`, plus framework adapters and paywall helpers
+- [@agenti/gateway](https://github.com/nirholas/agenti/tree/HEAD/packages/gateway#readme): paywall an Express API or MCP server with x402
+- [@agenti/facilitator](https://github.com/nirholas/agenti/tree/HEAD/packages/facilitator#readme): self-hosted x402 facilitator
+- [x402/](https://github.com/nirholas/agenti/tree/HEAD/x402#readme): copies of 73 x402 projects (paid services, facilitators, clients, MCP servers), each standalone with its own license
+- [@agenti/treasury](https://github.com/nirholas/agenti/tree/HEAD/packages/treasury#readme): budgets, human approvals, reports, webhooks, multisig, audit log
+- [@agenti/trust](https://github.com/nirholas/agenti/tree/HEAD/packages/trust#readme): ERC-8004 reputation, DIDs, payment credentials, agent registry, trust checks
+- [@agenti/commerce](https://github.com/nirholas/agenti/tree/HEAD/packages/commerce#readme): payment channels, streams, invoices, escrow, negotiation, pipelines, netting
+- [@agenti/server](https://github.com/nirholas/agenti/tree/HEAD/packages/server#readme): turn a function into a paid endpoint
+- [Plugins](https://agenti.cash/plugins/): Stripe, Bitrefill, Uniswap, LI.FI bridge, PayPal, Lightning
+- [@agenti/chain](https://github.com/nirholas/agenti/tree/HEAD/packages/chain#readme): launch kit and local devnet for Agenti Chain, which is not launched
+- [Roadmap sources](https://agenti.cash/roadmap-sources.md): what each feature is built on and how it was tested
+
+## Project
+
+- [Source](https://github.com/nirholas/agenti)
+- [Issues](https://github.com/nirholas/agenti/issues)
+- [Security policy](https://github.com/nirholas/agenti/blob/HEAD/SECURITY.md)

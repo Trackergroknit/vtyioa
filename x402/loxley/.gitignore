@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.db-journal
+*.sqlite
+.DS_Store
+coverage/
+contracts/out/
+contracts/cache/
+contracts/broadcast/**/dry-run/
+.turbo/

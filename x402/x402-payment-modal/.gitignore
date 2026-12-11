@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+package-lock.json
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+*.tmp.*

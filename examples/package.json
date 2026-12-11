@@ -1,0 +1,44 @@
+{
+  "name": "@agenti/examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "11": "tsx 11-crypto-thesis-loop.ts",
+    "22": "tsx 22-mcp-client.ts",
+    "01": "tsx 01-create-wallet.ts",
+    "02": "tsx 02-check-balance.ts",
+    "03": "tsx 03-pay-for-api.ts",
+    "04": "tsx 04-receive-payment.ts",
+    "05": "tsx 05-gate-express-api.ts",
+    "06": "tsx 06-langchain-agent.ts",
+    "07": "tsx 07-vercel-ai-agent.ts",
+    "08": "tsx 08-mcp-server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@agenti/core": "workspace:*",
+    "@agenti/facilitator": "workspace:*",
+    "@agenti/mcp": "workspace:*",
+    "@agenti/plugin-bitrefill": "workspace:*",
+    "@agenti/sdk": "workspace:*",
+    "@ai-sdk/anthropic": "^2.0.117",
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@hono/node-server": "^2.1.11",
+    "@langchain/anthropic": "^1.6.9",
+    "@langchain/core": "^1.5.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "ai": "^7.1.5",
+    "bs58": "^6.0.0",
+    "express": "^5.3.0",
+    "hono": "^5.0.1",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "langchain": "^1.6.11",
+    "typescript": "^7.0.2"
+  }
+}

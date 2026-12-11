@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Smithery deployment config for @three-ws/ibm-x402-mcp
+# https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    required: []
+  commandFunction: |
+    (config) => ({ command: "npx", args: ["-y", "@three-ws/ibm-x402-mcp"], env: {} })
